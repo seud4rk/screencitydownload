@@ -7,7 +7,7 @@ document.querySelector('#app').innerHTML = `
       <h1><span>Screen</span>City</h1>
       <p class="subtitle">Aplicativo oficial de mídia indoor</p>
 
-      <a class="download" href="/screenCity-1.13.apk" download>
+      <a class="download" href="/screencity-1.13.apk" download>
         BAIXAR SCREENCITY
       </a>
 
